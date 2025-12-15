@@ -42,7 +42,7 @@ Built specifically for the **Waveshare ESP32-S3-Touch-LCD-4.3**, leveraging its 
     ```
 3.  **Prepare the Files:**
     Ensure these files are in your sketch folder:
-    * `WiFi_Sniffer_Portrait_UK.ino` (The main code)
+    * `wifisniffer`.ino` (The main code)
     * `lvgl_v8_port.h` & `.cpp` (Display drivers)
     * `waveshare_sd_card.h` & `.cpp` (SD helpers)
     * `esp_panel_board_custom_conf.h` (Screen timing config)
